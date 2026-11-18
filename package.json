@@ -3,6 +3,7 @@
   "displayName": "BLE (abstract)",
   "minEngine": "0.40.0",
   "buildDefine": "DEKI_PACKAGE_BLE",
+  "deviceNeeds": ["bluetooth"],
   "requires": [],
   "features": [],
   "dependencies": {
